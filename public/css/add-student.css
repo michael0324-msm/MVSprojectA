@@ -1,0 +1,173 @@
+.add-student-page {
+    display: grid;
+}
+
+.add-student-card {
+    background: linear-gradient(180deg, rgba(255, 252, 248, 0.96), rgba(255, 242, 228, 0.96));
+    border: 1px solid var(--border-soft);
+    border-radius: 26px;
+    box-shadow: var(--shadow-soft);
+    padding: 2rem;
+}
+
+.add-student-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.add-student-eyebrow {
+    margin: 0 0 0.5rem;
+    color: var(--brand-strong);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.add-student-header h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 3vw, 2.7rem);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--bg-dark);
+}
+
+.add-student-copy {
+    max-width: 640px;
+    margin: 0.6rem 0 0;
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.add-student-form {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.add-student-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+}
+
+.add-student-span-full {
+    grid-column: 1 / -1;
+}
+
+.form-group {
+    display: grid;
+}
+
+.add-student-card .form-label {
+    margin-bottom: 0.6rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.add-student-card .form-control {
+    min-height: 56px;
+    border-radius: 16px;
+    border: 1px solid rgba(184, 113, 40, 0.16);
+    background: rgba(255, 251, 247, 0.96);
+    color: var(--text-main);
+    box-shadow: inset 0 1px 2px rgba(136, 96, 66, 0.05);
+    padding: 0.92rem 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.add-student-card .form-control::placeholder {
+    color: var(--text-muted);
+}
+
+.add-student-card .form-control:hover {
+    border-color: rgba(184, 113, 40, 0.28);
+}
+
+.add-student-card .form-control:focus {
+    border-color: rgba(242, 140, 40, 0.42);
+    background: #fffdfa;
+    color: var(--text-main);
+    box-shadow: 0 0 0 0.22rem rgba(242, 140, 40, 0.14);
+}
+
+.student-upload-field {
+    display: grid;
+    gap: 0.85rem;
+    padding: 1rem;
+    border: 1px solid rgba(184, 113, 40, 0.16);
+    border-radius: 18px;
+    background: linear-gradient(180deg, rgba(255, 247, 238, 0.94), rgba(255, 238, 217, 0.92));
+}
+
+.student-upload-input {
+    padding: 0.45rem;
+    min-height: auto;
+    border-style: dashed;
+    border-width: 1px;
+    background: rgba(255, 251, 247, 0.9);
+}
+
+.student-upload-input::file-selector-button {
+    margin-right: 0.9rem;
+    padding: 0.72rem 1rem;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--brand-strong), var(--brand));
+    color: #fff8f2;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.student-upload-copy {
+    display: grid;
+    gap: 0.2rem;
+}
+
+.student-upload-title {
+    color: var(--text-main);
+    font-weight: 700;
+}
+
+.student-upload-hint {
+    color: var(--text-secondary);
+    font-size: 0.92rem;
+}
+
+.add-student-actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+.add-student-actions .btn {
+    min-width: 146px;
+}
+
+@media (max-width: 768px) {
+    .add-student-card {
+        padding: 1.25rem;
+    }
+
+    .add-student-header {
+        flex-direction: column;
+    }
+
+    .add-student-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .add-student-span-full {
+        grid-column: auto;
+    }
+
+    .add-student-actions {
+        flex-direction: column;
+    }
+
+    .add-student-actions .btn {
+        width: 100%;
+    }
+}
